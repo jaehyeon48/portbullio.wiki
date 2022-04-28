@@ -1,1 +1,1 @@
-위키 홈페이지
+- [앱 아키텍처 이미지](https://github.com/jaehyeon48/portbullio/wiki/%EC%95%B1-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
