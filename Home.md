@@ -1,1 +1,2 @@
 - [앱 아키텍처 이미지](https://github.com/jaehyeon48/portbullio/wiki/%EC%95%B1-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
+- [사용된 기술 스택](https://github.com/jaehyeon48/portbullio/wiki/%EC%82%AC%EC%9A%A9%EB%90%9C-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
