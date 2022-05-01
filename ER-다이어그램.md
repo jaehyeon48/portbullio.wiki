@@ -1,1 +1,2 @@
-![Portbullio DB Schema](https://user-images.githubusercontent.com/50892653/165748041-0abe800d-4589-4a73-9f83-01753e436c93.svg)
+![Portbullio DB Schema](https://user-images.githubusercontent.com/50892653/166129831-722e7d19-89f6-4b6d-a32a-bd1db6cd1797.png)
+
